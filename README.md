@@ -203,7 +203,7 @@ zomato-sales-analytics/
 
 ## 👤 Author:
 
-**Tushar Varma**
+**"Tushar Varma"**
 - GitHub: [@TusharVarma1322](https://github.com/TusharVarma1322)
 
 ---
